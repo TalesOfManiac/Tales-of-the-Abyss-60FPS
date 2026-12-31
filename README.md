@@ -1,29 +1,31 @@
-# Tales of the Abyss – Improved 60 FPS Mod
+# Tales of the Abyss – Enhanced Widescreen v1.0
 
-**Version 1.0** · PS2 / PCSX2 · USA
+[Download the widescreen patch ZIP](./Tales_of_the_Abyss_Widescreen_USA_14FE77F7_v1.0.zip?raw=true)
 
-This improved 60 FPS patch was developed by TalesOfManiac (Projekt Abyss PL). The entire game was completed with the mod, and issues encountered during the playthrough were fixed along the way.
+For the original North American PS2 edition in PCSX2. Game serial **SLUS-21386**, game CRC **`14FE77F7`**.
 
-## Features
-- 60 FPS in battles, towns, dungeons and on the world map.
-- Fixes the freeze during the conversation with Van in Belkend and several other crashes encountered with the previous 60 FPS patch.
-- Pre-rendered movies retain their original frame rate.
+## What this patch does
 
-## Compatibility
-- Game: Tales of the Abyss (USA)
-- Serial: `SLUS-21386`
-- PCSX2 game CRC: `14FE77F7`
-- Tested on PCSX2 2.9.268 at normal speed (16:9).
+- Sets up 16:9 framing for gameplay, battles, and the world map.
+- Centers the menus, text, cursor, radar charts, and confirmation windows.
+- Carries over the K29 camera fixes for selected positions in Tartarus, Daath, Keterburg, Grand Chokmah, Belkend, and other locations.
 
 ## Installation
-1. Download the ZIP from [Releases](https://github.com/TalesOfManiac/Tales-of-the-Abyss-60FPS/releases).
-2. Extract `SLUS-21386_14FE77F7_60FPS.pnach` into your PCSX2 `cheats` folder.
-3. Enable cheats for the game and turn on **60 FPS - R27a QA**.
-4. Disable other 60 FPS patches to avoid conflicts, then restart the game.
 
-The mod is provided as a PNACH patch only. No game ROM or ISO is included.
+1. Close the game and extract `SLUS-21386_14FE77F7_16x9.pnach` into the PCSX2 `cheats` folder.
+2. In the game's properties, enable cheats and select **Widescreen 16:9** under **Cheats**. Disable other widescreen codes for this game, including the built-in **Widescreen 16:9** entry under **Patches**.
+3. Use a 16:9 aspect ratio, restart the game, and load an in-game save.
 
-## Report issues
-Please include your PCSX2 version, game CRC, the location or scene where the issue occurred, and steps to reproduce it.
+The optional Improved 60 FPS Mod v1.1 uses a separate PNACH.
 
-**TalesOfManiac** · [talesofmaniac.pl](https://talesofmaniac.pl)
+## Verification
+
+Tested in PCSX2 2.9.271 in 16:9. The world-map camera and the English main and System menus were checked with the 60 FPS mod enabled. The Tartarus cabin and its menu were checked at the original frame rate with the 60 FPS mod disabled.
+
+## Camera coverage
+
+The camera adjustments apply to selected rooms, camera angles, and story stages. Some views can still show the edge of the original scene geometry, including the floor edge in the Tartarus cabin.
+
+**ZIP SHA-256** `231c7acb2b58b3f58f3d9f9748ddbc57edc6826ad4ab97a36c0e509c7ad278be`
+
+By **TalesOfManiac**. The widescreen base draws on the community patch shipped with PCSX2. Black grid fix by sergx12. [PCSX2 patch source](https://github.com/PCSX2/pcsx2_patches/blob/main/patches/SLUS-21386_14FE77F7.pnach)
